@@ -3,10 +3,10 @@ import html, pathlib, re
 from datetime import datetime
 
 # ▼ ブラウザのタブに表示されるタイトル（検索結果にも使われます）
-SITE_TITLE = "・"
+SITE_TITLE = "Silent Margin"
 
 # ▼ ここにあなたの寄付ページ（Buy Me a Coffee や OFUSE）のURLを入れてください
-DONATE_URL = "https://buymeacoffee.com"
+DONATE_URL = "https://buymeacoffee.com/silentmargin"
 
 URL = re.compile(r"(https?://[^\s<]+)")
 
