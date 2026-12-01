@@ -19,6 +19,7 @@ TEMPLATE = """<!doctype html>
 <html lang="ja">
 <head>
 <meta charset="utf-8">
+<meta name="google-site-verification" content="W9a60Lb764XK0tID-36r2-Ril68bZ_4tyglL4i8gqqU" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Thoughts and daily logs.">
 <title>__TITLE__</title>
